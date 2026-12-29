@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="520" viewBox="0 0 1400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Attention Signals Collector flow</title>
+  <desc id="desc">Tags and SDKs send events to Attention Signals Collector, which writes to AWS Kinesis for enrichment and storage.</desc>
+  <defs>
+    <radialGradient id="halo"><stop stop-color="#00baff" stop-opacity=".12"/><stop offset="1" stop-color="#00baff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="signal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00baff"/><stop offset=".55" stop-color="#7240e9"/><stop offset="1" stop-color="#ff4d9d"/></linearGradient>
+  </defs>
+  <rect width="1400" height="520" fill="#090e1a"/><ellipse cx="700" cy="300" rx="650" ry="300" fill="url(#halo)"/>
+  <text x="55" y="70" fill="#58d4ff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11" font-weight="750" letter-spacing="1.8">ATTENTION SIGNALS / COLLECTOR</text>
+  <text x="55" y="125" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="39" font-weight="770" letter-spacing="-1.2">Independent event collection. Compatible by design.</text>
+  <text x="55" y="158" fill="#9eabc3" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17">A close AWS Kinesis compatibility baseline with an Attention Signals-owned roadmap.</text>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <rect x="55" y="215" width="260" height="175" rx="20" fill="#111a2e" stroke="#00baff" stroke-opacity=".3"/>
+    <circle cx="95" cy="258" r="17" fill="#00baff" fill-opacity=".12" stroke="#00baff" stroke-opacity=".55"/><path d="M87 258h16M95 250v16" stroke="#58d4ff" stroke-width="2" stroke-linecap="round"/>
+    <text x="80" y="310" fill="#58d4ff" font-size="11" font-weight="750" letter-spacing="1.3">EVENT SOURCES</text><text x="80" y="344" fill="#f8fafc" font-size="22" font-weight="700">Tags &amp; SDKs</text><text x="80" y="370" fill="#9eabc3" font-size="14">Browser · server · webhooks</text>
+    <rect x="405" y="215" width="300" height="175" rx="20" fill="#0c192b" stroke="url(#signal)" stroke-opacity=".7"/>
+    <g transform="translate(435 244) scale(.42)"><rect x="0" y="28" width="14" height="36" rx="7" fill="#00baff"/><rect x="24" y="14" width="14" height="64" rx="7" fill="#00baff"/><rect x="48" y="0" width="14" height="92" rx="7" fill="#168cf4"/><rect x="72" y="-18" width="14" height="128" rx="7" fill="#ff4d9d"/><rect x="96" y="0" width="14" height="92" rx="7" fill="#7240e9"/><rect x="120" y="14" width="14" height="64" rx="7" fill="#a88bff"/><rect x="144" y="28" width="14" height="36" rx="7" fill="#a88bff"/></g>
+    <text x="435" y="310" fill="#c7b7ff" font-size="11" font-weight="750" letter-spacing="1.3">ATTENTION SIGNALS</text><text x="435" y="344" fill="#f8fafc" font-size="22" font-weight="700">Collector</text><text x="435" y="370" fill="#9eabc3" font-size="14">Validate · serialize · deliver</text>
+    <rect x="795" y="215" width="250" height="175" rx="20" fill="#111a2e" stroke="#a88bff" stroke-opacity=".3"/>
+    <path d="M830 267c20-24 45-24 65 0-20 24-45 24-65 0Z" fill="#a88bff" fill-opacity=".12" stroke="#a88bff" stroke-width="2"/><path d="M830 267c20 24 45 24 65 0" fill="none" stroke="#a88bff" stroke-width="2"/>
+    <text x="820" y="310" fill="#c7b7ff" font-size="11" font-weight="750" letter-spacing="1.3">EVENT STREAM</text><text x="820" y="344" fill="#f8fafc" font-size="22" font-weight="700">AWS Kinesis</text><text x="820" y="370" fill="#9eabc3" font-size="14">Scalable event delivery</text>
+    <rect x="1135" y="215" width="210" height="175" rx="20" fill="#111a2e" stroke="#ff4d9d" stroke-opacity=".3"/>
+    <path d="M1170 250h45M1170 263h45M1170 276h30" stroke="#ff85be" stroke-width="3" stroke-linecap="round"/>
+    <text x="1160" y="310" fill="#ff85be" font-size="11" font-weight="750" letter-spacing="1.3">DOWNSTREAM</text><text x="1160" y="344" fill="#f8fafc" font-size="20" font-weight="700">Enrich &amp; store</text><text x="1160" y="370" fill="#9eabc3" font-size="14">Existing consumers</text>
+  </g>
+  <g fill="none" stroke="url(#signal)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M325 302h60m-12-10 12 10-12 10M715 302h60m-12-10 12 10-12 10M1055 302h60m-12-10 12 10-12 10"/></g>
+  <rect x="55" y="438" width="1290" height="1" fill="#7286b8" fill-opacity=".16"/>
+  <text x="55" y="477" fill="#8f9db8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12" font-weight="650" letter-spacing=".8">APACHE 2.0 · COMPATIBILITY BASELINE 2.10.0 · ATTENTION SIGNALS BUILD AND RELEASE ROADMAP</text>
+</svg>

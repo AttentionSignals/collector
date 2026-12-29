@@ -32,15 +32,7 @@ This repository gives that open-source foundation an active home under our own r
 
 The initial compatibility target is deliberately narrow:
 
-```text
-Trackers and event sources
-          ↓
-Attention Signals Collector
-          ↓
-AWS Kinesis event streams
-          ↓
-Enrichment and downstream processing
-```
+![Trackers, applications, and advertising events flowing through Attention Signals Collector into AWS Kinesis](docs/assets/attention-signals-collector-flow.png)
 
 Each later release will document its compatibility, security review, and operational guarantees.
 
