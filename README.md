@@ -1,59 +1,61 @@
-# Scala Stream Collector
-[![Build Status][build-image]][build-wf]
-[![Release][release-image]][releases]
-[![License][license-image]][license]
+# Attention Signals Collector
 
+**Open foundation. Independent engineering.**
 
-## Introduction
+High-throughput event collection for the Attention Signals data platform.
 
-The Scala Stream Collector is an event collector for [Snowplow][snowplow], written in Scala.
-It sets a third-party cookie, allowing user tracking across domains.
+Attention Signals Collector is an independently maintained evolution of the Apache 2.0 Snowplow Scala Stream Collector. We start with Snowplow Collector `2.10.0` and its AWS Kinesis support because they closely fit our existing event infrastructure.
 
-The Scala Stream Collector is designed to be easy to setup and store [Thrift][thrift] Snowplow
-events to [Amazon Kinesis][kinesis] and [NSQ][nsq], and is built on top of [akka-http][akka-http].
+This repository gives that open-source foundation an active home under our own roadmap. Attention Signals is taking responsibility for its builds, security maintenance, operational documentation, and future product development while preserving upstream history and attribution.
 
-## Find out more
+## Where the project is heading
 
-| Technical Docs             | Setup Guide          | Roadmap                     | Contributing              |
-|----------------------------|----------------------|-----------------------------|---------------------------|
-| ![i1][techdocs-image]      | ![i2][setup-image]   | ![i3][roadmap-image]        | ![i4][contributing-image] |
-| [Technical Docs][techdocs] | [Setup Guide][setup] | [Snowplow Roadmap][roadmap] | _coming soon_             |
+- **Compatible from the start:** Preserve the tracker endpoints, event payloads, and Kinesis output used by the existing pipeline.
+- **Built and released by Attention Signals:** Establish reproducible builds, controlled container images, software bills of materials, and vulnerability review.
+- **Designed for our platform:** Evolve collection capabilities for advertising events, privacy and consent, organization-aware ingestion, observability, and the four-service Attention Signals architecture.
+
+## Roadmap
+
+- [x] Establish the verified Apache 2.0 source baseline
+- [x] Preserve upstream Git history, copyright, and license notices
+- [ ] Validate the unmodified AWS Kinesis build and test suite
+- [ ] Publish an Attention Signals-built image with provenance and security metadata
+- [ ] Validate end-to-end compatibility in staging
+- [ ] Adopt the Attention Signals build in production with a rollback path
+- [ ] Develop new collector capabilities on an independent release cycle
+
+## Current status
+
+**Foundation established.** The source baseline and public product direction are in place. Build validation and the first Attention Signals artifact are the next engineering milestones.
+
+The initial compatibility target is deliberately narrow:
+
+```text
+Trackers and event sources
+          ↓
+Attention Signals Collector
+          ↓
+AWS Kinesis event streams
+          ↓
+Enrichment and downstream processing
+```
+
+Each later release will document its compatibility, security review, and operational guarantees.
+
+## Source baseline
+
+| Item | Value |
+| --- | --- |
+| Upstream project | [`snowplow/stream-collector`](https://github.com/snowplow/stream-collector) |
+| Upstream release | [`2.10.0`](https://github.com/snowplow/stream-collector/tree/2.10.0) |
+| Upstream commit | `fd41ec04665a8dfd68dc7d7e610d49556a35e96d` |
+| Initial variant | Scala Stream Collector for AWS Kinesis |
+| License | [Apache License 2.0](LICENSE-2.0.txt) |
 
 ## Copyright and license
 
-The Scala Stream Collector is copyright 2013-2022 Snowplow Analytics Ltd.
+Original Scala Stream Collector copyright 2013–2022 Snowplow Analytics Ltd. Subsequent modifications are contributed by the Attention Signals project and its contributors.
 
-Licensed under the [Apache License, Version 2.0][license] (the "License");
-you may not use this software except in compliance with the License.
+Licensed under the [Apache License, Version 2.0](LICENSE-2.0.txt). Unless required by applicable law or agreed to in writing, software distributed under the license is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
-
-[snowplow]: http://snowplowanalytics.com
-
-[thrift]: http://thrift.apache.org
-[kinesis]: http://aws.amazon.com/kinesis
-[akka-http]: http://doc.akka.io/docs/akka-http/current/scala/http/introduction.html
-[nsq]: http://nsq.io/
-
-[techdocs-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/techdocs.png
-[setup-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/setup.png
-[roadmap-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/roadmap.png
-[contributing-image]: https://d3i6fms1cm1j0i.cloudfront.net/github/images/contributing.png
-
-[techdocs]: https://docs.snowplowanalytics.com/docs/pipeline-components-and-applications/stream-collector/
-[setup]: https://docs.snowplowanalytics.com/docs/getting-started-on-snowplow-open-source/
-[roadmap]: https://github.com/snowplow/snowplow/projects/7
-[contributing]: https://docs.snowplowanalytics.com/docs/contributing/
-
-[build-image]: https://github.com/snowplow/stream-collector/workflows/build/badge.svg
-[build-wf]: https://github.com/snowplow/stream-collector/actions?query=workflow%3Abuild
-
-[release-image]: https://img.shields.io/github/v/release/snowplow/stream-collector?sort=semver&style=flat
-[releases]: https://github.com/snowplow/stream-collector
-
-[license-image]: http://img.shields.io/badge/license-Apache--2-blue.svg?style=flat
-[license]: http://www.apache.org/licenses/LICENSE-2.0
+Snowplow and related marks remain the property of their respective owners.
