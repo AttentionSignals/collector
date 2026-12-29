@@ -4,6 +4,8 @@
 
 High-throughput event collection for the Attention Signals data platform.
 
+See the [Attention Signals platform architecture and ownership roadmap](https://github.com/AttentionSignals/platform).
+
 Attention Signals Collector is an independently maintained evolution of the Apache 2.0 Snowplow Scala Stream Collector. We start with Snowplow Collector `2.10.0` and its AWS Kinesis support because they closely fit our existing event infrastructure.
 
 This repository gives that open-source foundation an active home under our own roadmap. Attention Signals is taking responsibility for its builds, security maintenance, operational documentation, and future product development while preserving upstream history and attribution.
