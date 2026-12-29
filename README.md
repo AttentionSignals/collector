@@ -6,7 +6,7 @@ High-throughput event collection for the Attention Signals data platform.
 
 See the [Attention Signals platform architecture and ownership roadmap](https://github.com/AttentionSignals/platform).
 
-Attention Signals Collector is an independently maintained evolution of the Apache 2.0 Snowplow Scala Stream Collector. We start with Snowplow Collector `2.10.0` and its AWS Kinesis support because they closely fit our existing event infrastructure.
+Attention Signals Collector is our independently maintained event collector, built from an Apache 2.0 open-source foundation. Its initial `2.10.0` compatibility baseline and AWS Kinesis support closely fit our existing event infrastructure.
 
 This repository gives that open-source foundation an active home under our own roadmap. Attention Signals is taking responsibility for its builds, security maintenance, operational documentation, and future product development while preserving upstream history and attribution.
 
@@ -52,12 +52,12 @@ Each later release will document its compatibility, security review, and operati
 | Upstream release | [`2.10.0`](https://github.com/snowplow/stream-collector/tree/2.10.0) |
 | Upstream commit | `fd41ec04665a8dfd68dc7d7e610d49556a35e96d` |
 | Initial variant | Scala Stream Collector for AWS Kinesis |
-| License | [Apache License 2.0](LICENSE-2.0.txt) |
+| License | [Apache License 2.0](LICENSE) |
 
 ## Copyright and license
 
-Original Scala Stream Collector copyright 2013–2022 Snowplow Analytics Ltd. Subsequent modifications are contributed by the Attention Signals project and its contributors.
+Original Scala Stream Collector copyright 2013–2022 Snowplow Analytics Ltd. See [NOTICE](NOTICE) for provenance and attribution.
 
-Licensed under the [Apache License, Version 2.0](LICENSE-2.0.txt). Unless required by applicable law or agreed to in writing, software distributed under the license is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+Upstream code and Attention Signals modifications are distributed under the [Apache License, Version 2.0](LICENSE). The original license and copyright notices are preserved. Unless required by applicable law or agreed to in writing, software distributed under the license is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 
-Snowplow and related marks remain the property of their respective owners.
+The Attention Signals name and logo are project brand assets. Snowplow and related marks remain the property of their respective owners.

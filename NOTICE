@@ -1,0 +1,15 @@
+Attention Signals Collector
+Copyright 2026 Attention Signals contributors
+
+This product includes software developed by Snowplow Analytics Ltd.
+Original Scala Stream Collector copyright 2013-2022 Snowplow Analytics Ltd.
+
+Upstream project: https://github.com/snowplow/stream-collector
+Upstream compatibility baseline: 2.10.0
+Upstream commit: fd41ec04665a8dfd68dc7d7e610d49556a35e96d
+
+The original upstream code and Attention Signals modifications are distributed
+under the Apache License, Version 2.0. See LICENSE.
+
+Upstream copyright and license notices are preserved. Attention Signals product
+branding does not imply endorsement by the upstream project or its contributors.
